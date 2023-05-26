@@ -2,6 +2,7 @@
 
    Aplicación que permite consultar información sobre series de televisión.
 
+[[https://github.com/DiegoCorchuelo/EjercicioImplementacion01/blob/main/resources/Diagrama.png|alt=Diagrama De Clases]]
 
 ## Glosario de términos
 
